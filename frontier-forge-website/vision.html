@@ -33,6 +33,7 @@
             overflow: hidden;
         }
         .vision-hero-content { position: relative; z-index: 2; max-width: 860px; }
+        .vision-hero .secure-badge { color: rgba(255,255,255,0.75); }
         .vision-eyebrow {
             font-family: var(--font-display);
             letter-spacing: 0.3em;
@@ -56,6 +57,11 @@
             line-height: 1.6;
             margin: 0 auto 2.25rem;
             max-width: 720px;
+        }
+        /* Global styles.css paints <strong> black, which disappears on the dark hero photo. */
+        .vision-hero p.lede strong {
+            color: #f0a35c;
+            font-weight: 700;
         }
 
         /* Generic section shells (reuse look of donate page) */
@@ -257,7 +263,7 @@
             color: #fff;
         }
         .secure-badge {
-            display: inline-flex; align-items: center; gap: 0.4rem;
+            display: flex; justify-content: center; align-items: center; gap: 0.4rem;
             margin-top: 1rem; color: var(--color-medium-gray); font-size: 0.85rem;
         }
         .give-note {
@@ -374,7 +380,7 @@
     <section class="vision-section">
         <div class="container">
             <h2>Where We Stand</h2>
-            <p class="section-sub">We bid on a campus this August and were outbid. The search continues — and the fund is intact.</p>
+            <p class="section-sub">We bid on a campus in August 2026 and were outbid. The search continues — and the fund is intact.</p>
             <div class="prose">
                 <p>For most of 2026 we pursued a specific property in Mount Hope, West Virginia — a former federal training campus that would have been a remarkable fit. It went to auction on <strong>August 19, 2026</strong>. We bid to the limit our board had authorized, and someone else went higher.</p>
                 <p>We are disappointed, but we are not discouraged. <strong>Every dollar given to the Building Fund is still in the Building Fund</strong>, and we are actively looking at other properties across southern West Virginia. We would rather wait for the right home than rush into the wrong one.</p>
